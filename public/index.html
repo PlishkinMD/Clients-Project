@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Листва · Полив комнатных растений</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/js/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a href="#catalog" class="brand">
+        <svg width="38" height="40" viewBox="0 0 38 40" fill="currentColor" aria-hidden="true">
+          <path d="M17 38C17 24 0 32 1 11Q21 13 19 29Q20 5 37 2Q38 22 22 25L20 38Z"/>
+        </svg>Листва
+      </a>
+      <nav>
+        <a href="#catalog">Каталог</a>
+        <a href="#garden">Мои растения <span id="count"></span></a>
+        <a href="#journal">Журнал</a>
+      </nav>
+      <time></time>
+    </div>
+  </header>
+  <main class="wrap">
+    <p id="warning" role="alert" hidden></p>
+    <div class="intro">
+      <div>
+        <h1></h1>
+        <p id="description"></p>
+      </div>
+      <label id="searchBox">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+        </svg>
+        <input type="search" aria-label="Поиск по названию" placeholder="Поиск по названию" maxlength="60">
+      </label>
+    </div>
+    <div id="tools">
+      <div id="filters"></div>
+      <select aria-label="Порядок растений"></select>
+    </div>
+    <section id="results" aria-label="Результаты" aria-live="polite"></section>
+  </main>
+  <dialog aria-labelledby="heading">
+    <button id="close" aria-label="Закрыть">×</button>
+    <form novalidate>
+      <div class="portrait"></div>
+      <h2 id="heading"></h2>
+      <p id="species"></p>
+      <label>Название<input name="title" maxlength="40" required></label>
+      <label>Интервал полива в днях<input name="days" type="number" min="1" max="90" required></label>
+      <label id="dateLabel">Последний полив<input name="last" type="date" min="1900-01-01" required></label>
+      <p id="error" role="alert"></p>
+      <button class="primary" type="submit"></button>
+      <button type="button" id="remove" class="danger">Удалить растение</button>
+    </form>
+  </dialog>
+  <div id="notice" role="status"></div>
+</body>
+</html>
