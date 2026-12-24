@@ -1,0 +1,56 @@
+[
+  {
+    "id": 0,
+    "name": "Монстера",
+    "latin": "Monstera deliciosa",
+    "days": 7
+  },
+  {
+    "id": 1,
+    "name": "Алоэ вера",
+    "latin": "Aloe vera",
+    "days": 21
+  },
+  {
+    "id": 2,
+    "name": "Калатея",
+    "latin": "Calathea roseopicta",
+    "days": 5
+  },
+  {
+    "id": 3,
+    "name": "Фикус каучуконосный",
+    "latin": "Ficus elastica",
+    "days": 10
+  },
+  {
+    "id": 4,
+    "name": "Нефролепис",
+    "latin": "Nephrolepis exaltata",
+    "days": 4
+  },
+  {
+    "id": 5,
+    "name": "Сансевиерия",
+    "latin": "Sansevieria trifasciata",
+    "days": 21
+  },
+  {
+    "id": 6,
+    "name": "Пилея",
+    "latin": "Pilea peperomioides",
+    "days": 7
+  },
+  {
+    "id": 7,
+    "name": "Опунция",
+    "latin": "Opuntia",
+    "days": 28
+  },
+  {
+    "id": 8,
+    "name": "Спатифиллум",
+    "latin": "Spathiphyllum",
+    "days": 5
+  }
+]
